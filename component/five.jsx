@@ -59,7 +59,7 @@ function five() {
         <h2 className="text-yellow-200 font-extrabold text-base sm:text-lg">5000+ Happy Users</h2>
         <span className="text-yellow-200 font-extrabold hidden sm:inline">•</span>
         <div className="flex gap-2 items-center">
-          <img className="w-5 h-5 object-contain" src="../public/star.png" alt="Star rating" />
+          <img className="w-5 h-5 object-contain" src="/star.png" alt="Star rating" />
           <h2 className="text-yellow-400 font-extrabold text-base sm:text-lg">4.9 Average Rating</h2>
         </div>
       </div>

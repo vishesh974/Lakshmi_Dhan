@@ -11,7 +11,7 @@ function comments(props) {
         >
           <div className="flex gap-1 m-5 shrink-0">
             {star.map((_, index) => (
-              <img key={index} className="w-4 h-4 object-contain" src="../public/star.png" alt="star" />
+              <img key={index} className="w-4 h-4 object-contain" src="/star.png" alt="star" />
             ))}
           </div>
 
