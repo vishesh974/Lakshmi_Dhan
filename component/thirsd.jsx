@@ -3,37 +3,37 @@ import React from 'react';
 const boxData = [
   {
     id: 1,
-    img: "../public/magnet.png", 
+    img: "/magnet.png", 
     text: "Dhan Aakarshan",
     text2: "Attracts Wealth and new Opportunities",
   },
   {
     id: 2,
-    img: "../public/finan.png",
+    img: "/finan.png",
     text: "Financial Stability",
     text2: "Helps In retaining the money you earn",
   },
   {
     id: 3,
-    img: "../public/wind.png",
+    img: "/wind.png",
     text: "Positive Energy Flow",
     text2: "Clears negative vibrations from home",
   },
   {
     id: 4,
-    img: "../public/bag.png",
+    img: "/bag.png",
     text: "Business Growth",
     text2: "Removes obstacles in business success",
   },
   {
     id: 5,
-    img: "../public/heart.png",
+    img: "/heart.png",
     text: "Peaceful Environment",
     text2: "Bring harmony and peace to the faimily",
   },
   {
     id: 6,
-    img: "../public/sun.png",
+    img: "/sun.png",
     text: "Lakshmi Kripa",
     text2: "Activates divine blessings",
   },
